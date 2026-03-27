@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joy in A Box | Made-To-Order</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container flex-between">
+                <div class="header-left"></div>
+                <div class="logo-container">
+                    <a href="index.html" class="logo">Joy in A Box E-Commerce Website</a>
+                </div>
+                <div class="header-icons">
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-heart"></i></a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="decor.html">Décor <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="decor.html#wall-art">Wall Art</a></li>
+                            <li><a href="decor.html#vases">Vases</a></li>
+                            <li><a href="decor.html#lighting">Lighting</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="made-to-order.html" class="active">Made-To-Order <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="made-to-order.html#furniture">Custom Furniture</a></li>
+                            <li><a href="made-to-order.html#art">Personalized Art</a></li>
+                            <li><a href="made-to-order.html#textiles">Tailored Textiles</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="fluff-and-snuggles.html">Fluff & Snuggles <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="fluff-and-snuggles.html#cushions">Cushions</a></li>
+                            <li><a href="fluff-and-snuggles.html#blankets">Blankets</a></li>
+                            <li><a href="fluff-and-snuggles.html#rugs">Rugs</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about-contact.html">About / Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header container">
+            <h1 class="page-title">Custom Creations</h1>
+            <p class="page-description">Tailored home décor to match your unique style and vision.</p>
+        </section>
+
+        <section class="custom-showcase container">
+            <h2 class="section-title">Customizable Categories</h2>
+            <div class="grid grid-3">
+                <div class="product-card" id="furniture">
+                    <img src="images/custom.jpg" alt="Custom Furniture">
+                    <h3>Custom Furniture</h3>
+                    <p>Tables, chairs, and shelving units built to your exact dimensions.</p>
+                </div>
+                <div class="product-card" id="art">
+                    <img src="images/p_art.jpg" alt="Personalized Art">
+                    <h3>Personalized Art</h3>
+                    <p>Commissioned paintings and digital art tailored to your color palette.</p>
+                </div>
+                <div class="product-card" id="textiles">
+                    <img src="images/T_Textiles.jpg" alt="Tailored Textiles">
+                    <h3>Tailored Textiles</h3>
+                    <p>Curtains, bedspreads, and upholstery with your choice of premium fabrics.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section container">
+            <h2 class="section-title">Our Made-To-Order Process</h2>
+            <div class="process-grid grid grid-4">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <h3>Consultation</h3>
+                    <p>Share your ideas, color preferences, and space requirements with us.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <h3>Design Phase</h3>
+                    <p>Our expert designers create a digital mockup for your approval.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <h3>Crafting</h3>
+                    <p>Skilled artisans bring your vision to life using premium materials.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <h3>Delivery</h3>
+                    <p>Your unique piece is carefully packaged and shipped to your door.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="custom-cta container">
+            <div class="cta-card">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Fill out our custom order form and let's create something beautiful together.</p>
+                <a href="about-contact.html#contact-form" class="btn">Get a Quote</a>
+            </div>
+        </section>
+        
+        <!-- Media element requirement: Embedded Video -->
+        <section class="video-section container">
+            <h2 class="section-title">Behind the Scenes</h2>
+            <div class="video-container">
+                <!-- Using a high-quality interior design process video from YouTube -->
+                <iframe width="100%" height="500" src="https://www.youtube.com/embed/5UfP8G_YpNo" title="The Craft of Custom Furniture" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container grid grid-4">
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <p>Joy in A Box is dedicated to providing high-quality, modern home décor that inspires joy and comfort in every space.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="decor.html">Décor</a></li>
+                    <li><a href="made-to-order.html">Made-To-Order</a></li>
+                    <li><a href="fluff-and-snuggles.html">Fluff & Snuggles</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Decor Lane, Style City</p>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@joyinabox.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Joy in A Box. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="#" class="float-btn scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></a>
+        <a href="https://wa.me/1234567890" class="float-btn whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <script>
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.onscroll = function() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                scrollTopBtn.style.display = "flex";
+            } else {
+                scrollTopBtn.style.display = "none";
+            }
+        };
+        scrollTopBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+    </script>
+</body>
+</html>
